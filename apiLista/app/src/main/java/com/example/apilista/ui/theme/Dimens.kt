@@ -1,0 +1,53 @@
+package com.example.apilista.ui.theme
+
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+object Dimens {
+    // Padding y Spacing
+    val paddingExtraSmall = 4.dp
+    val paddingSmall = 8.dp
+    val paddingMedium = 16.dp
+    val paddingLarge = 24.dp
+    val paddingExtraLarge = 32.dp
+
+    // Spacing entre elementos
+    val spacingExtraSmall = 4.dp
+    val spacingSmall = 8.dp
+    val spacingMedium = 12.dp
+    val spacingLarge = 16.dp
+    val spacingExtraLarge = 24.dp
+
+    // Alturas de componentes
+    val buttonHeightSmall = 40.dp
+    val buttonHeightMedium = 48.dp
+    val buttonHeightLarge = 56.dp
+
+    val textFieldHeight = 56.dp
+    val textAreaHeight = 100.dp
+
+    // Anchos mínimos
+    val minTouchTarget = 48.dp
+    val minButtonWidth = 64.dp
+
+    // Bordes y esquinas
+    val cornerRadiusSmall = 4.dp
+    val cornerRadiusMedium = 8.dp
+    val cornerRadiusLarge = 16.dp
+
+    // Elevaciones
+    val elevationNone = 0.dp
+    val elevationSmall = 2.dp
+    val elevationMedium = 4.dp
+    val elevationLarge = 8.dp
+
+    // Tamaños de texto
+    val textSizeExtraSmall = 10.sp
+    val textSizeSmall = 12.sp
+    val textSizeMedium = 14.sp
+    val textSizeBody = 16.sp
+    val textSizeLarge = 18.sp
+    val textSizeTitle = 20.sp
+    val textSizeHeadline = 24.sp
+    val textSizeDisplay = 28.sp
+}
